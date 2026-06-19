@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Administrador",
+    "usuario": "admin",
+    "contrasena": "1234",
+    "rol": "ADMIN"
+  },
+  {
+    "nombre": "Bibliotecario",
+    "usuario": "biblio",
+    "contrasena": "1234",
+    "rol": "BIBLIOTECARIO"
+  },
+  {
+    "nombre": "Roman",
+    "usuario": "Andres",
+    "contrasena": "123",
+    "rol": "CONSULTA"
+  }
+]

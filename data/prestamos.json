@@ -1,0 +1,11 @@
+[
+  {
+    "idPrestamo": "4439c9d5-8624-4902-a797-c9e105391b5c",
+    "idLibro": "1",
+    "tituloLibro": "Cien años de soledad",
+    "nombreUsuario": "admin",
+    "fechaPrestamo": "2026-06-19",
+    "fechaDevolucion": "2026-06-26",
+    "devuelto": true
+  }
+]

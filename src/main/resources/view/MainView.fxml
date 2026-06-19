@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.MainViewController">
+    <!-- Barra superior -->
+    <HBox alignment="CENTER_LEFT" spacing="15" style="-fx-background-color: #2c3e50; -fx-padding: 10 20;">
+        <Label text="Biblioteca" style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="lblUsuario" style="-fx-text-fill: #ecf0f1;"/>
+        <Button text="Cerrar Sesion" style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold;" onAction="#handleLogout"/>
+    </HBox>
+
+    <!-- Contenido -->
+    <TabPane fx:id="tabPane" VBox.vgrow="ALWAYS">
+        <Tab text="Libros" closable="false"/>
+        <Tab text="Prestamos" closable="false"/>
+    </TabPane>
+</VBox>

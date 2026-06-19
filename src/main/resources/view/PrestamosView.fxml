@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PrestamosViewController">
+    <padding>
+        <Insets bottom="15" left="15" right="15" top="15"/>
+    </padding>
+
+    <!-- Formulario -->
+    <GridPane hgap="10" vgap="10">
+        <padding>
+            <Insets bottom="10"/>
+        </padding>
+
+        <Label text="Libro:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <ComboBox fx:id="comboLibros" GridPane.columnIndex="1" GridPane.rowIndex="0" prefWidth="300"/>
+
+        <Label text="Usuario:" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <TextField fx:id="txtUsuario" GridPane.columnIndex="3" GridPane.rowIndex="0" prefWidth="200"/>
+
+        <HBox spacing="10" GridPane.columnIndex="0" GridPane.rowIndex="1" GridPane.columnSpan="4">
+            <Button text="Prestar" style="-fx-background-color: #2980b9; -fx-text-fill: white; -fx-font-weight: bold;" onAction="#handlePrestar"/>
+            <Button text="Devolver" style="-fx-background-color: #f39c12; -fx-text-fill: white; -fx-font-weight: bold;" onAction="#handleDevolver"/>
+            <Button text="Actualizar" onAction="#handleActualizar"/>
+        </HBox>
+    </GridPane>
+
+    <!-- Tabla -->
+    <TableView fx:id="tablaPrestamos" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="Usuario" prefWidth="150" fx:id="colUsuario"/>
+            <TableColumn text="Libro" prefWidth="200" fx:id="colLibro"/>
+            <TableColumn text="Fecha Prestamo" prefWidth="130" fx:id="colFechaP"/>
+            <TableColumn text="Fecha Devolucion" prefWidth="130" fx:id="colFechaD"/>
+            <TableColumn text="Devuelto" prefWidth="80" fx:id="colDevuelto"/>
+        </columns>
+    </TableView>
+</VBox>

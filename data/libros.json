@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "titulo": "Cien años de soledad",
+    "autor": "Gabriel Garcia Marquez",
+    "isbn": "978-8437604947",
+    "anio": 1967,
+    "disponible": true
+  },
+  {
+    "id": "2",
+    "titulo": "El principito",
+    "autor": "Antoine de Saint-Exupery",
+    "isbn": "978-8426141594",
+    "anio": 1943,
+    "disponible": true
+  },
+  {
+    "id": "3",
+    "titulo": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "isbn": "978-8420412146",
+    "anio": 1605,
+    "disponible": true
+  },
+  {
+    "id": "e8234775-6435-47d0-b631-fb33d59ac4fd",
+    "titulo": "Harry potter y la piedra filosofal",
+    "autor": "j.k Rowling",
+    "isbn": "978-8437603456",
+    "anio": 1997,
+    "disponible": true
+  }
+]
